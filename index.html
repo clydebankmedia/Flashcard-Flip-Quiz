@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flashcard Flip Quiz</title>
+    <link rel="stylesheet" href="theme.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="questions.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+    <!-- Landing Screen -->
+    <div id="landing">
+        <h1>Flashcard Quiz</h1>
+        <p>Test your knowledge with a set of multiple-choice questions. Click Start to begin!</p>
+        <button id="start-btn">Start Game</button>
+    </div>
+
+    <!-- Game Board (hidden until game starts) -->
+    <div id="game" class="hidden">
+        <h2>Flashcard Quiz</h2>
+        <!-- Score + Progress -->
+        <div id="status">
+            <p>Total Questions: <span id="total">0</span></p>
+            <p>Score: <span id="score">0</span></p>
+            <p>Remaining: <span id="remaining">0</span></p>
+        </div>
+
+        <!-- Flashcard Area -->
+        <div id="card">
+            <p id="question">Question will appear here</p>
+            <div id="options">
+                <button class="answer">Option 1</button>
+                <button class="answer">Option 2</button>
+                <button class="answer">Option 3</button>
+            </div>
+            <button id="submit-btn">Submit Answer</button>
+        </div>
+
+        <!-- Feedback -->
+        <div id="feedback" role="alert"></div>
+    </div>
+</body>
+
+</html>

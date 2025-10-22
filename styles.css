@@ -1,0 +1,130 @@
+/* styles.css */
+
+/* ===== Page Layout ===== */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+    background-color: #f9f9f9;
+    color: var(--color-text);
+    text-align: center;
+    padding: 2rem;
+}
+
+/* ===== Landing Screen ===== */
+#landing {
+    max-width: 480px;
+    margin-top: 6rem;
+}
+
+#landing h1 {
+    margin-bottom: 1rem;
+}
+
+#landing p {
+    color: var(--color-muted);
+    margin-bottom: 2rem;
+}
+
+#start-btn {
+    @extend .btn;
+    background: var(--color-primary);
+    color: #fff;
+}
+
+#start-btn:hover {
+    opacity: 0.9;
+}
+
+/* ===== Game Board ===== */
+#game {
+    width: 100%;
+    max-width: 520px;
+    margin: 2rem auto;
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow-soft);
+    padding: 2rem;
+    text-align: center;
+}
+
+/* ===== Status Bar ===== */
+#status {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+}
+
+/* ===== Flashcard Area ===== */
+#card {
+    margin-top: 1rem;
+}
+
+#question {
+    font-size: 1.1rem;
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 1.5rem 0;
+}
+
+.answer {
+    background: #f2f6ff;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    padding: 0.75rem 1rem;
+    cursor: pointer;
+    transition: var(--transition);
+}
+
+.answer:hover {
+    background: #e9f0ff;
+}
+
+.answer.active {
+    background: #cce5ff;
+    border-color: var(--color-primary);
+}
+
+/* ===== Submit Button ===== */
+#submit-btn {
+    @extend .btn;
+    background: var(--color-primary);
+    color: #fff;
+    margin-top: 1rem;
+}
+
+#submit-btn:hover {
+    opacity: 0.9;
+}
+
+/* ===== Feedback Area ===== */
+#feedback {
+    margin-top: 1.25rem;
+    font-weight: 600;
+    padding: 0.75rem;
+    border-radius: var(--radius);
+    transition: var(--transition);
+}
+
+/* Feedback States (added via JS) */
+#feedback.correct {
+    background-color: #f0fff4;
+    color: var(--color-success);
+    border: 1px solid #9ae6b4;
+}
+
+#feedback.incorrect {
+    background-color: #fff5f5;
+    color: var(--color-danger);
+    border: 1px solid #feb2b2;
+}
